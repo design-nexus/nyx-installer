@@ -7,7 +7,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 authors = ["Ken Smith"]
-repository = "https://github.com/nyxos-project/nyx-installer"
+repository = "https://github.com/design-nexus/nyx-installer"
 
 [workspace.dependencies]
 anyhow = "1"

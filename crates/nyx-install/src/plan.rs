@@ -419,7 +419,7 @@ impl Plan {
 
   inputs = {{
     # The release channel: stable, or testing for what's next.
-    nyxos.url = "github:nyxos-project/nyxos/{channel}";
+    nyxos.url = "github:design-nexus/nyxos/{channel}";
 
     # The system settings Settings, Welcome and the Store change (the Nyx System Manager
     # and NyxOS Recovery pass it to each rebuild).
@@ -743,7 +743,7 @@ mod tests {
     fn the_files_it_writes() {
         let p = plan(Target::Erase { disk: "/dev/nvme0n1".into() });
         let f = p.flake_nix();
-        assert!(f.contains("nyxos.url = \"github:nyxos-project/nyxos/stable\";"));
+        assert!(f.contains("nyxos.url = \"github:design-nexus/nyxos/stable\";"));
         assert!(f.contains("nixosConfigurations.nyx-laptop = nyxos.lib.mkSystem {"));
         let h = p.host_nix();
         assert!(h.contains("description = \"Amy \\\"A\\\" Smith\";"));
